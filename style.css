@@ -1,0 +1,165 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#F5F7FF;
+color:#333;
+}
+
+/* Navigation */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 80px;
+
+background:linear-gradient(90deg,#6C63FF,#4EA8DE);
+color:white;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin:0 15px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:bold;
+}
+
+nav ul li a:hover{
+color:#FFD166;
+}
+
+/* Hero */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px;
+
+background:linear-gradient(135deg,#6C63FF,#FF6584);
+color:white;
+}
+
+.hero-text h1{
+font-size:45px;
+}
+
+.hero-text span{
+color:#FFD166;
+}
+
+.hero-text p{
+margin-top:15px;
+line-height:1.6;
+}
+
+button{
+margin-top:20px;
+padding:12px 30px;
+border:none;
+
+background:linear-gradient(45deg,#FF6584,#FF9A44);
+
+color:white;
+font-size:16px;
+
+border-radius:25px;
+cursor:pointer;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+.profile{
+width:250px;
+border-radius:50%;
+}
+
+/* About */
+
+#about{
+padding:80px;
+text-align:center;
+background:#f0f0f0;
+}
+
+h2{
+color:#6C63FF;
+margin-bottom:20px;
+}
+
+/* Skills */
+
+#skills{
+padding:80px;
+text-align:center;
+}
+
+.skill-container{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:30px;
+}
+
+.skill-card{
+background:white;
+padding:25px;
+width:200px;
+
+border-radius:10px;
+
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+border-top:5px solid #6C63FF;
+}
+
+/* Projects */
+
+#projects{
+padding:80px;
+background:#f0f0f0;
+text-align:center;
+}
+
+.project{
+background:white;
+margin:20px auto;
+padding:25px;
+
+width:60%;
+
+border-left:6px solid #FF6584;
+
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Contact */
+
+#contact{
+padding:80px;
+text-align:center;
+}
+
+/* Footer */
+
+footer{
+background:linear-gradient(90deg,#6C63FF,#FF6584);
+color:white;
+text-align:center;
+padding:20px;
+}
